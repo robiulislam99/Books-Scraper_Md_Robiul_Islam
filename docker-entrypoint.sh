@@ -1,3 +1,4 @@
+#!/bin/sh
 # Runs inside the container on startup.
 
 
