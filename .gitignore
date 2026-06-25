@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environmen
+venv/
+
+# Scrapy output files – generated at runtime
+books.json
+books.csv
+books.xml
+books.db
+
+# OS junk
+.DS_Store
+Thumbs.db
