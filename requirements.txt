@@ -1,0 +1,16 @@
+# Core scraping framework
+scrapy==2.11.2
+
+# Async I/O engine used by Scrapy internally
+Twisted==24.3.0
+
+# TLS / SSL stack 
+pyOpenSSL==24.1.0
+cryptography==42.0.8
+service-identity==24.1.0
+
+# Scrapyd – the HTTP server that schedules and runs spiders remotely
+scrapyd==1.4.3
+
+# scrapyd-client – provides the `scrapyd-deploy` CLI command
+scrapyd-client==2.0.0
